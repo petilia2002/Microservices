@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: user-service
+#  profiles:
+#    active: test
+  config:
+    import: optional:configserver:http://localhost:8888
+  web:
+    encoding:
+      charset: UTF-8
+      enabled: true
+      force: true
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: refresh,health,info
+
+dotenv:
+  charset: UTF-8

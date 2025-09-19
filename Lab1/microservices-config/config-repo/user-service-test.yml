@@ -1,0 +1,11 @@
+spring:
+  mvc:
+    charset: UTF-8
+server:
+  servlet:
+    encoding:
+      charset: UTF-8
+      force: true
+
+app:
+  description: ${USER_SERVICE_DESCRIPTION:User Service — ТЕСТОВЫЙ профиль}
